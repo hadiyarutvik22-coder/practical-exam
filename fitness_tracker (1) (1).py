@@ -1,9 +1,3 @@
-"""
-Personal Fitness Tracker Dashboard
-Requirements: pandas, numpy, matplotlib, seaborn
-Run: python fitness_tracker.py
-"""
-
 
 import numpy as np
 import pandas as pd
